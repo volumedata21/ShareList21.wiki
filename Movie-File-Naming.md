@@ -1,5 +1,3 @@
-# Movie File Naming
-
 ### Examples:
 Typical movie example for movies with one file or multiple resolutions.
 ```
@@ -34,7 +32,7 @@ Works when there is a singular movie file.<br>
 ```The Godfather (1972).mkv```
 <hr>
 
-### Official Plex documentation on naming<br>
+### Official Plex documentation on naming movies<br>
 [Naming and organizing movies](https://support.plex.tv/articles/naming-and-organizing-your-movie-media-files/)<br>
 [Multi Version Movie Naming](https://support.plex.tv/articles/200381043-multi-version-movies/)<br>
 [Movie versions and editions](https://support.plex.tv/articles/multiple-editions/)
