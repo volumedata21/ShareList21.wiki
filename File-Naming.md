@@ -1,20 +1,22 @@
-## Movie File Naming
+# Movie File Naming
 
-Prime examples:
+### Examples:
+Typical movie example for movies with one file or multiple resolutions.
 ```
 The Godfather (1972) - 4k.mkv
 The Godfather (1972) - 1080p.mkv
 The Godfather (1972) - 480p.mkv
 ```
 
+### Examples using IMDB tagging:
+This can help with pulling correct movie information from IMDB or TheTVDB
 ```
-Super Detailed example:
 /Movies
    /Batman Begins (2005) {imdb-tt0372784}
       Batman Begins (2005) {imdb-tt0372784}.mp4
 ```
 
-Overkill file name example:<br>
+### Examples using editions, versions, resolutions and codecs:<br>
 ```
 /Media
    /Movies
@@ -27,7 +29,8 @@ Overkill file name example:<br>
          Blade Runner (1982).4k.hevc {edition-Director's Cut}.mkv
 ```
 
-Acceptable file name example:<br>
+### Simplified Example<br>
+Works when there is a singular movie file.<br>
 ```The Godfather (1972).mkv```
 <hr>
 
