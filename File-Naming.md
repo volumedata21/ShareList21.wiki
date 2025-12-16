@@ -29,3 +29,9 @@ Overkill file name example:<br>
 
 Acceptable file name example:<br>
 ```The Godfather (1972).mkv```
+<hr>
+
+### Official Plex documentation on naming<br>
+[Naming and organizing movies](https://support.plex.tv/articles/naming-and-organizing-your-movie-media-files/)<br>
+[Multi Version Movie Naming](https://support.plex.tv/articles/200381043-multi-version-movies/)<br>
+[Movie versions and editions](https://support.plex.tv/articles/multiple-editions/)
